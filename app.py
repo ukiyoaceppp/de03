@@ -36,7 +36,7 @@ def get_users():
 def home():
     rows, db_type = get_users()
     tr = "".join(f"<tr><td>{r[0]}</td><td>{r[1]}</td></tr>" for r in rows)
-    return f"<h2>Danh sach User ({db_type}) - De 03</h2><table border='1' cellpadding='8'><tr><th>ID</th><th>Name</th></tr>{tr}</table>"
+    return f"<h1>Xin chao</h1><h2>Danh sach User ({db_type}) - De 03</h2><table border='1' cellpadding='8'><tr><th>ID</th><th>Name</th></tr>{tr}</table>"
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
